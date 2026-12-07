@@ -18,7 +18,7 @@
 param()
 
 $ScriptVersion    = "1.11.4"
-$LangflowVersion  = "1.13.4"
+$LangflowVersion  = "1.13.5"
 $PythonVersion    = "3.12"
 $LangflowDir      = "$env:USERPROFILE\langflow"
 $UvBinDir         = "$env:USERPROFILE\.local\bin"
