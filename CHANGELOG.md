@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## v1.11.5 (2026-12-11)
+
 - feat: upgrade Langflow to 1.14.0 after all supported platform install checks pass
 
 ## v1.11.4 (2026-11-25)
